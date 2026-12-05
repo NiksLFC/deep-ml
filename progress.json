@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:45:40.520Z",
+  "generated_at": "2026-12-05T16:56:16.394Z",
   "items": {
     "math:166": {
       "kind": "math",
@@ -11,6 +11,19 @@
       "path": "math/0166-ring-all-reduce-communication-volume-and-time",
       "first_solved_at": "2026-12-05T08:45:35.381Z",
       "last_pushed_at": "2026-12-05T08:45:35.381Z"
+    },
+    "intuition:both-lights-green": {
+      "kind": "intuition",
+      "id": "both-lights-green",
+      "title": "Both lights green",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/both-lights-green",
+      "path": "intuition/both-lights-green-both-lights-green",
+      "first_solved_at": "2026-12-05T16:56:15.896Z",
+      "last_pushed_at": "2026-12-05T16:56:15.896Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
