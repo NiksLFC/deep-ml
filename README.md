@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 0 problems · 0 labs · 1 math · 1 intuition
+**3** solved · 0 problems · 0 labs · 1 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-05 | [solution](intuition/both-lights-green-both-lights-green) |
+| [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-05 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 
 ---
 
